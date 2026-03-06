@@ -1,0 +1,24 @@
+## .NET / Visual Studio
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+
+## NuGet
+**/[Pp]ackages/*
+*.nupkg
+
+## OS files
+.DS_Store
+Thumbs.db
